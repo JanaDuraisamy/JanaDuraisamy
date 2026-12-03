@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Neon divider">
+  <defs><linearGradient id="g"><stop stop-color="#00F5FF"/><stop offset=".5" stop-color="#BF7BFF"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient></defs>
+  <path d="M0 12H1200" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+  <path d="M0 12H1200" stroke="#EAFBFF" stroke-width="1" stroke-dasharray="3 18" opacity=".7">
+    <animate attributeName="stroke-dashoffset" from="0" to="-84" dur="4s" repeatCount="indefinite"/>
+  </path>
+</svg>

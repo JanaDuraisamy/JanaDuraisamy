@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="title">
+  <title id="title">Keep building. Keep evolving.</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00F5FF"/><stop offset=".5" stop-color="#BF7BFF"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="130" rx="14" fill="#0B1020"/>
+  <path d="M30 28H1170M30 102H1170" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+  <text x="600" y="76" text-anchor="middle" fill="#EAFBFF" font-family="monospace" font-size="28" letter-spacing="5" filter="url(#glow)">KEEP BUILDING. KEEP EVOLVING.</text>
+  <circle cx="120" cy="65" r="4" fill="#00F5FF"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1080" cy="65" r="4" fill="#FF3CAC"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></circle>
+</svg>
