@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Jana Duraisamy — Developer profile</title>
+  <desc id="desc">Minimal, dark editorial banner with subtle animated line details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11151B"/><stop offset="1" stop-color="#202833"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#66788A" stop-opacity=".15"/><stop offset=".5" stop-color="#C5D0DC" stop-opacity=".9"/><stop offset="1" stop-color="#66788A" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <path d="M0 238H1200" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M90 72H1110" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M90 238H1110" stroke="url(#line)" stroke-width="1.5" stroke-dasharray="180 1020">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1200" dur="12s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="118" text-anchor="middle" fill="#9AA4B2" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="6">FULL-STACK DEVELOPER  /  PRODUCT CREATOR</text>
+  <text x="600" y="180" text-anchor="middle" fill="#F2F4F7" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="1">JANA DURAISAMY</text>
+  <text x="600" y="211" text-anchor="middle" fill="#AAB4C0" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">WEB  ·  MOBILE  ·  AI-ASSISTED ENGINEERING</text>
+  <circle cx="90" cy="72" r="3" fill="#C5D0DC"><animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1110" cy="238" r="3" fill="#C5D0DC"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+</svg>

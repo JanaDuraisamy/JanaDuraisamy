@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title">
+  <title id="title">Thanks for visiting</title>
+  <rect width="1200" height="100" rx="12" fill="#161B22"/>
+  <path d="M60 50H1140" stroke="#687586" stroke-opacity=".45" stroke-width="1"/>
+  <path d="M60 50H1140" stroke="#C5D0DC" stroke-width="1.5" stroke-dasharray="70 1070">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="39" text-anchor="middle" fill="#F2F4F7" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="3">THANKS FOR STOPPING BY</text>
+  <text x="600" y="70" text-anchor="middle" fill="#9AA4B2" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">LEARN  ·  BUILD  ·  IMPROVE</text>
+</svg>
